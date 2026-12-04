@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e285-dedup-cross-audit-2026-11-25",
+  "seal": "OMEGA-000000240",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T14:55:18Z",
+  "sealed_merkle_root": "0bf81a4a63ee42149fdfbe203ac31a5e45b4108471b59737069639993fc92610",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ }
+]

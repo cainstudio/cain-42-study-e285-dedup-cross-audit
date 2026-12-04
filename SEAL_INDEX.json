@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e285-dedup-cross-audit-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e285-dedup-cross-audit-2026-11-25/",
+   "decision_id": "fd_b759fc7673024917be3de0b7",
+   "ip_flagged": 0,
+   "merkle_root": "0bf81a4a63ee42149fdfbe203ac31a5e45b4108471b59737069639993fc92610",
+   "seal_label": "OMEGA-000000240",
+   "seal_number": 240,
+   "sealed_at": "2026-11-25T14:55:18Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e285_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e285.verify.v1\", \"checks\": 22, \"passed\": 22, \"failed\": [], \"verdict\": \"PARTIAL\", \"external_review\": \"NOT_OBTAINED\"}"
+  }
+ }
+}
