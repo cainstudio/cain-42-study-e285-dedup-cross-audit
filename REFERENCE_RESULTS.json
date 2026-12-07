@@ -1,0 +1,30 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 1,
+  "PASS": 1,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 1,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "e285-dedup-cross-audit-2026-11-25",
+   "seal": "OMEGA-000000240",
+   "listing": "MANIFEST.json",
+   "files_verified": 12,
+   "verifier": "verify_e285_offline.py",
+   "tail": "{\"schema\": \"cain42.e285.verify.v1\", \"checks\": 22, \"passed\": 22, \"failed\": [], \"verdict\": \"PARTIAL\", \"external_review\": \"NOT_OBTAINED\"}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.15
+  }
+ ]
+}
